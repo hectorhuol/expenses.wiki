@@ -1,0 +1,1 @@
+This is a small project that is looking for help with the traking of the daily expenses. With this tool the idea is give to the people the posibilty of make decision based on the information stored by the tool.
